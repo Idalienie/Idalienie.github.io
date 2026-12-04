@@ -7,3 +7,5 @@ title: Min nettside
 
 Heihei 
 Dette er en nettside
+
+Jeg skjønner ikke hvorfor den ikke funker
